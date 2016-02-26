@@ -1,4 +1,4 @@
-# Welcome at Componette Wiki!
+# Welcome at Componette!
 
 Table of content:
 
