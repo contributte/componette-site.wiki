@@ -24,7 +24,7 @@ Make sure there are any PHP errors / warnings.
 
 Make sure you are not break a coding standards.
 
-- Run `vendor/bin/phpcs --standard=ruleset.xml --extensions=php --encoding=utf-8 -nsp app tests`
+- Run `vendor/bin/codesniffer --standard=ruleset.xml --extensions=php --encoding=utf-8 -nsp app tests`
 
 ## Tests
 
