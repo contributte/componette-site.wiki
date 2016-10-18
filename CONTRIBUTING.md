@@ -19,15 +19,18 @@ For developing you can use `gulp watch`, it's monitor every **CSS** and **JS** f
 Make sure there are any PHP errors / warnings.
 
 - Run `vendor/bin/parallel-lint app tests`
+- Run `bin/linter`
 
 ## Code Sniffer
 
 Make sure you are not break a coding standards.
 
-- Run `vendor/bin/codesniffer --standard=ruleset.xml --extensions=php --encoding=utf-8 -nsp app tests`
+- Run `vendor/bin/phpcs --standard=ruleset.xml --extensions=php --encoding=utf-8 -nsp app tests`
+- Run `bin/codesniffer`
 
 ## Tests
 
 Make sure you are not break a consistency.
 
 - Run `vendor/bin/tester tests/cases -s -p php`
+- Run `bin/tester`
