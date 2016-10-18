@@ -1,25 +1,42 @@
 # Roadmap
 
-## v1.2.0
-- ?
-
-## v1.1.0
-
-- List of official nette packages (https://github.com/componette/componette.com/issues/44)
-- Established logo (https://github.com/componette/componette.com/issues/38)
-- More addon stats (https://github.com/componette/componette.com/issues/37)
-- Track addon releases (https://github.com/componette/componette.com/issues/36)
-- About page, instructions, introduction (https://github.com/componette/componette.com/issues/35)
-
------
+Comming soon.
 
 # Releases
 
 ```
-Minor releases are every 2 weeks on friday.
+Minor releases are every 2 weeks (almost) on friday.
 ```
 
-## Next: **1.0.7**
+### 1.1.0 [18.10.2016]
+
+- Improvement: download github releases in html mode
+- Improvement: better readme [[#78](https://github.com/componette/componette.com/issues/78)]
+- Improvement: addon sidebar [[#77](https://github.com/componette/componette.com/issues/77)]
+- Feature: added addon releases
+- Improvement: common curl client
+- Improvement: finalize symfony commands
+- Fix: do not disable curl ssl verify [[#60](https://github.com/componette/componette.com/issues/60)]
+- Feature: added report page/link [[#29](https://github.com/componette/componette.com/issues/29)]
+- Fix: image resolving also over src [#64]
+- Improvement: sync homepage headline links 
+- Improvement: convert EOF to unix style [#57]
+- Improvement: update composer.json (autoloading, classmap, etc) 
+- Feature: added editorconfig [#57]
+- Feature: track composer.json [#59]
+- Feature: update to Nette 2.4, Nette\Tester 2.0
+
+### 1.0.7 [04.06.2016]
+
+- Improvement: added waffle badge to Readme
+- Improvement: added github-like buttons
+- Improvement: addon detail - added link to github [#55]
+- Feature: added bower install (same as composer require)
+- Improvement: github-like copy & paste title
+- Fix: autofocus search form on Homepage
+- Feature: change opensearch suggestion
+- Fix: default ordering by owner / tag [#52]
+- Monitoring: monitor composer clipboard && opening embedded images
 
 ### 1.0.6 [11.04.2016]
 
